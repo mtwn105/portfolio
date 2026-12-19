@@ -8,7 +8,7 @@ Personal portfolio for [amitwani.dev](https://amitwani.dev), built with HTML, CS
 
 ## Deploy
 
-Build the included Dockerfile in Coolify, using the `main` branch and container port `80`.
+Deploy the included Docker Compose file in Coolify using the `main` branch. Set the portfolio service domain to your public hostname and route it to container port `80` through the Coolify proxy.
 
 ## Content updates
 
