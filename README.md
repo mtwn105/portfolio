@@ -1,27 +1,21 @@
-# Amitwanidev
+# Amit Wani — Portfolio
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 8.3.2.
+Personal portfolio for [amitwani.dev](https://amitwani.dev), built with HTML, CSS and JavaScript.
 
-## Development server
+## Run locally
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The app will automatically reload if you change any of the source files.
+    python3 -m http.server 8080
 
-## Code scaffolding
+## Deploy
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+Build the included Dockerfile in Coolify, using the `main` branch and container port `80`.
 
-## Build
+## Content updates
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory. Use the `--prod` flag for a production build.
+The **Update portfolio feeds** GitHub Actions workflow refreshes Medium, Dev.to, the personal blog and YouTube daily at midnight IST. It commits updates to `index.html` when content changes. You can also dispatch the workflow manually.
 
-## Running unit tests
+For deployment workflows triggered by a GitHub Actions push, set the optional `FEED_PUSH_TOKEN` repository secret to a token with repository contents write access.
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+To refresh content locally:
 
-## Running end-to-end tests
-
-Run `ng e2e` to execute the end-to-end tests via [Protractor](http://www.protractortest.org/).
-
-## Further help
-
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI README](https://github.com/angular/angular-cli/blob/master/README.md).
+    python3 scripts/update_feeds.py

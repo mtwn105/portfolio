@@ -1,0 +1,43 @@
+name: Update portfolio feeds
+
+on:
+  schedule:
+    - cron: '30 18 * * *' # Midnight IST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: portfolio-feed-refresh-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.FEED_PUSH_TOKEN || github.token }}
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Refresh articles and videos
+        run: python scripts/update_feeds.py
+
+      - name: Commit and push updated feeds
+        run: |
+          git add index.html
+          if git diff --cached --quiet; then
+            echo 'Feeds are already up to date.'
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'chore: refresh portfolio feeds'
+          git push

@@ -1,0 +1,805 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Amit Wani — Full-Stack Engineer @ AWS</title>
+    <meta
+      name="description"
+      content="Amit Wani is a Full-Stack Engineer at AWS and 7x AWS Certified builder working on high-scale cloud platforms, agentic AI and developer tools."
+    />
+    <meta name="author" content="Amit Wani" />
+    <meta name="theme-color" content="#f5f2ec" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://amitwani.dev/" />
+    <meta property="og:title" content="Amit Wani — Full-Stack Engineer @ AWS" />
+    <meta
+      property="og:description"
+      content="Building reliable cloud systems & AI products that actually ship. 10+ years across payments, telecom and agentic AI."
+    />
+    <meta property="og:image" content="https://amitwani.dev/og-image.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@mtwn105" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css?v=2" />
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+
+    <script defer src="https://stat.scube.in.net/getinfo.js" data-website-id="d33c1761-541d-478c-9192-32058db08763"></script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Amit Wani",
+        "url": "https://amitwani.dev",
+        "jobTitle": "Full-Stack Engineer",
+        "worksFor": { "@type": "Organization", "name": "Amazon Web Services (AWS)" },
+        "address": { "@type": "PostalAddress", "addressLocality": "Mumbai", "addressCountry": "IN" },
+        "sameAs": [
+          "https://github.com/mtwn105",
+          "https://linkedin.com/in/mtwn105",
+          "https://x.com/mtwn105",
+          "https://medium.com/@mtwn105",
+          "https://dev.to/mtwn105",
+          "https://www.youtube.com/@AmitWani"
+        ]
+      }
+    </script>
+  </head>
+
+  <body id="top">
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" id="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#top" aria-label="Amit Wani — home">
+          <span class="brand-mark" aria-hidden="true">AW</span>
+          <span class="brand-name">Amit Wani</span>
+        </a>
+
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="site-nav"
+          aria-label="Open menu"
+        >
+          <span class="nav-toggle-box" aria-hidden="true">
+            <span></span>
+            <span></span>
+          </span>
+        </button>
+
+        <nav class="site-nav" id="site-nav" aria-label="Primary">
+          <a href="#work">Work</a>
+          <a href="#experience">Experience</a>
+          <a href="#stack">Stack</a>
+          <a href="#writing">Writing</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- Hero -->
+      <section class="hero container" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow reveal">
+            <span class="status-dot" aria-hidden="true"></span>
+            Full-Stack Engineer @ AWS · Mumbai, India
+          </p>
+          <h1 id="hero-title" class="reveal" style="--d: 60ms">
+            I build reliable cloud systems &amp; AI products that
+            <em>actually ship.</em>
+          </h1>
+          <p class="hero-lead reveal" style="--d: 140ms">
+            I'm Amit — a full-stack engineer with 10+ years of building software
+            across payments, telecom and agentic AI. I've shipped high-scale
+            payment platforms, built products on AWS Bedrock &amp; AgentCore, and
+            I care about software that holds up in production.
+          </p>
+          <div class="hero-actions reveal" style="--d: 220ms">
+            <a class="btn btn-primary" href="#work">View selected work</a>
+            <a class="btn btn-ghost" href="mailto:mtwn105@gmail.com">Get in touch</a>
+          </div>
+          <ul class="hero-links reveal" style="--d: 300ms" aria-label="Social links">
+            <li>
+              <a href="https://github.com/mtwn105" target="_blank" rel="noopener"><span class="icon icon-github" aria-hidden="true"></span>GitHub</a>
+            </li>
+            <li>
+              <a href="https://linkedin.com/in/mtwn105" target="_blank" rel="noopener"><span class="icon icon-linkedin" aria-hidden="true"></span>LinkedIn</a>
+            </li>
+            <li>
+              <a href="https://x.com/mtwn105" target="_blank" rel="noopener"><span class="icon icon-x" aria-hidden="true"></span>X</a>
+            </li>
+            <li>
+              <a href="https://medium.com/@mtwn105" target="_blank" rel="noopener"><span class="icon icon-medium" aria-hidden="true"></span>Medium</a>
+            </li>
+            <li>
+              <a href="mailto:mtwn105@gmail.com"><span class="icon icon-gmail" aria-hidden="true"></span>Email</a>
+            </li>
+          </ul>
+        </div>
+
+        <aside class="hero-card reveal" style="--d: 200ms" aria-label="At a glance">
+          <figure class="hero-portrait">
+            <img
+              src="/assets/github-avatar.jpg"
+              alt="GitHub profile illustration of Amit Wani"
+              width="460"
+              height="460"
+              fetchpriority="high"
+            />
+          </figure>
+          <div class="hero-card-row">
+            <span class="label">Currently</span>
+            <span>Full-Stack Engineer, AWS ProServe</span>
+          </div>
+          <div class="hero-card-row">
+            <span class="label">Focus</span>
+            <span>Agentic AI · Bedrock · AgentCore · MCP</span>
+          </div>
+          <div class="hero-card-row">
+            <span class="label">Certified</span>
+            <span>7× AWS Certified</span>
+          </div>
+          <div class="hero-card-row">
+            <span class="label">Based</span>
+            <span>Mumbai, India · <span id="ist-time">IST</span></span>
+          </div>
+        </aside>
+      </section>
+
+      <!-- Stats -->
+      <section class="stats container reveal" aria-label="Career highlights">
+        <dl class="stats-grid">
+          <div class="stat">
+            <dt class="stat-label">Years shipping software</dt>
+            <dd class="stat-value">10+</dd>
+          </div>
+          <div class="stat">
+            <dt class="stat-label">AWS certifications</dt>
+            <dd class="stat-value">7×</dd>
+          </div>
+          <div class="stat">
+            <dt class="stat-label">Microservices modernized</dt>
+            <dd class="stat-value">10+</dd>
+          </div>
+          <div class="stat">
+            <dt class="stat-label">Hackathon wins</dt>
+            <dd class="stat-value">2×</dd>
+          </div>
+        </dl>
+      </section>
+
+      <!-- Work -->
+      <section class="section container" id="work" aria-labelledby="work-title">
+        <header class="section-head reveal">
+          <p class="section-index">01 — Work</p>
+          <h2 id="work-title">Selected work</h2>
+          <p class="section-note">
+            Products and tools I've designed, built and shipped — from live side
+            projects to open-source infrastructure.
+          </p>
+        </header>
+
+        <div class="work-grid">
+          <a class="project-card reveal" href="https://sgbanalyzer.com" target="_blank" rel="noopener">
+            <div class="project-top">
+              <span class="project-num">01</span>
+              <span class="badge">Live</span>
+            </div>
+            <h3>SGB Analyzer</h3>
+            <p>
+              Sovereign Gold Bond analytics that compare bonds against live
+              gold prices to surface better deals.
+            </p>
+            <div class="project-foot">
+              <ul class="tags">
+                <li>Next.js</li>
+                <li>Kubernetes</li>
+                <li>Fintech</li>
+              </ul>
+              <span class="arrow" aria-hidden="true">↗</span>
+            </div>
+          </a>
+
+          <a class="project-card reveal" style="--d: 70ms" href="https://github.com/mtwn105/decipher-research-agent" target="_blank" rel="noopener">
+            <div class="project-top">
+              <span class="project-num">02</span>
+              <span class="badge">Open source</span>
+            </div>
+            <h3>DecipherIt</h3>
+            <p>
+              An AI research assistant that turns topics, links and documents
+              into interactive notebooks.
+            </p>
+            <div class="project-foot">
+              <ul class="tags">
+                <li>Next.js</li>
+                <li>LLMs</li>
+                <li>RAG</li>
+              </ul>
+              <span class="arrow" aria-hidden="true">↗</span>
+            </div>
+          </a>
+
+          <a class="project-card reveal" href="https://github.com/mtwn105/TripCraft" target="_blank" rel="noopener">
+            <div class="project-top">
+              <span class="project-num">03</span>
+              <span class="badge">Hackathon winner</span>
+            </div>
+            <h3>TripCraft AI</h3>
+            <p>
+              A multi-agent travel planner that turns your preferences into
+              complete itineraries, stays and budgets.
+            </p>
+            <div class="project-foot">
+              <ul class="tags">
+                <li>AI Agents</li>
+                <li>Next.js</li>
+                <li>LLMs</li>
+              </ul>
+              <span class="arrow" aria-hidden="true">↗</span>
+            </div>
+          </a>
+
+          <a class="project-card reveal" style="--d: 70ms" href="https://github.com/mtwn105/contractbridge" target="_blank" rel="noopener">
+            <div class="project-top">
+              <span class="project-num">04</span>
+              <span class="badge">Open source</span>
+            </div>
+            <h3>ContractBridge</h3>
+            <p>
+              A self-healing control plane that detects API contract drift and
+              repairs it with locally verified AI.
+            </p>
+            <div class="project-foot">
+              <ul class="tags">
+                <li>Python</li>
+                <li>Gemma</li>
+                <li>Temporal</li>
+                <li>MCP</li>
+              </ul>
+              <span class="arrow" aria-hidden="true">↗</span>
+            </div>
+          </a>
+        </div>
+
+        <div class="more-projects reveal">
+          <h3 class="subhead">More projects</h3>
+          <ul class="more-list">
+            <li>
+              <a href="https://github.com/mtwn105/zerodha-mcp" target="_blank" rel="noopener">
+                <span class="more-name">Zerodha MCP Server</span>
+                <span class="more-desc">Natural-language trading assistant over Zerodha APIs, MCP, Agno &amp; Google ADK</span>
+                <span class="more-arrow" aria-hidden="true">↗</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/mtwn105/xpenser-whatsapp-bot" target="_blank" rel="noopener">
+                <span class="more-name">Xpenser</span>
+                <span class="more-desc">AI WhatsApp expense manager built with Twilio &amp; Gemini</span>
+                <span class="more-arrow" aria-hidden="true">↗</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/mtwn105/audio-intel" target="_blank" rel="noopener">
+                <span class="more-name">AudioIntel</span>
+                <span class="more-desc">Transcription, summaries and insights for audio &amp; video</span>
+                <span class="more-arrow" aria-hidden="true">↗</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/mtwn105/MailTales" target="_blank" rel="noopener">
+                <span class="more-name">MailTales</span>
+                <span class="more-desc">Turns mundane emails into shareable visual stories</span>
+                <span class="more-arrow" aria-hidden="true">↗</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/mtwn105/YourYearInCode" target="_blank" rel="noopener">
+                <span class="more-name">GitHub Wrapped</span>
+                <span class="more-desc">Your year in code, Spotify Wrapped style</span>
+                <span class="more-arrow" aria-hidden="true">↗</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/mtwn105/webbie" target="_blank" rel="noopener">
+                <span class="more-name">Webbie</span>
+                <span class="more-desc">Chatbots from your own data in minutes with MindsDB</span>
+                <span class="more-arrow" aria-hidden="true">↗</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/mtwn105/journal-cli" target="_blank" rel="noopener">
+                <span class="more-name">Journal CLI</span>
+                <span class="more-desc">Write your daily journal from the terminal and save it to Notion</span>
+                <span class="more-arrow" aria-hidden="true">↗</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/mtwn105/memer-telegram-bot" target="_blank" rel="noopener">
+                <span class="more-name">Memer Bot</span>
+                <span class="more-desc">All-in-one Telegram bot for searching and creating memes</span>
+                <span class="more-arrow" aria-hidden="true">↗</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/mtwn105/personal-inflation-calculator" target="_blank" rel="noopener">
+                <span class="more-name">Personal Inflation Calculator</span>
+                <span class="more-desc">See how inflation really hits your household budget in India</span>
+                <span class="more-arrow" aria-hidden="true">↗</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Experience -->
+      <section class="section container" id="experience" aria-labelledby="experience-title">
+        <header class="section-head reveal">
+          <p class="section-index">02 — Experience</p>
+          <h2 id="experience-title">Where I've built</h2>
+          <p class="section-note">
+            A decade of shipping software — from early Windows and Android apps
+            and an Alexa rank checker to enterprise platforms and agentic AI at
+            scale.
+          </p>
+        </header>
+
+        <div class="timeline">
+          <article class="role reveal">
+            <div class="role-meta">
+              <p class="role-period">May 2025 — Present</p>
+              <p class="role-place">Mumbai · On-site</p>
+            </div>
+            <div class="role-body">
+              <div class="role-head">
+                <span class="company-logo">
+                  <img src="/assets/logo-aws.svg" alt="" width="304" height="182" loading="lazy" />
+                </span>
+                <div>
+                  <h3>Amazon Web Services (AWS)</h3>
+                  <p class="role-title">Full-Stack Engineer · AWS Professional Services</p>
+                </div>
+              </div>
+              <p class="role-summary">
+                Building high-scale, cloud-native and agentic AI platforms for
+                enterprise BFSI customers.
+              </p>
+              <ul class="role-points">
+                <li>Built and scaled high-throughput payment services for a national payments platform.</li>
+                <li>Built automation for a production multi-tenant agentic AI service desk validated at 10,000+ TPS, with RBAC/KMS and self-service onboarding.</li>
+                <li>Built an event-driven pipeline processing ~150K records in under 5 minutes.</li>
+                <li>Led API delivery for an agentic loan-origination platform, integrating banking and third-party systems.</li>
+                <li>Modernized a payments platform into 10+ microservices with Java 21, Spring Boot, Kafka, Istio and EKS.</li>
+                <li>Shipped EKS/AMI upgrade automation and prototyped AgentCore and Strands MCP agents.</li>
+              </ul>
+              <ul class="tags">
+                <li>Java</li>
+                <li>Spring Boot</li>
+                <li>AWS</li>
+                <li>Bedrock</li>
+                <li>AgentCore</li>
+                <li>EKS</li>
+                <li>Kafka</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="role reveal">
+            <div class="role-meta">
+              <p class="role-period">Sep 2021 — May 2025</p>
+              <p class="role-place">Mumbai · On-site</p>
+            </div>
+            <div class="role-body">
+              <div class="role-head">
+                <span class="company-logo">
+                  <img src="/assets/logo-jio.svg" alt="" width="24" height="24" loading="lazy" />
+                </span>
+                <div>
+                  <h3>Jio</h3>
+                  <p class="role-title">Backend Team Lead (2023–2025) · Software Development Engineer (2021–2023)</p>
+                </div>
+              </div>
+              <p class="role-summary">
+                Led 7+ engineers on JioPhoneCall AI and JioEVA, Jio's
+                omni-channel assistant platform.
+              </p>
+              <ul class="role-points">
+                <li>Built JioPhoneCall AI from scratch — transcription, speaker diarization, summarization and voice fingerprinting.</li>
+                <li>Shipped JioEVA assistants across 4 channels — voice, video, WhatsApp and Instagram — for enterprise clients.</li>
+                <li>Ran JioCS, an AI customer-care bot handling 2M+ calls a day.</li>
+                <li>Delivered CPaaS capabilities including call masking and outbound campaigns.</li>
+              </ul>
+              <ul class="tags">
+                <li>Java</li>
+                <li>Spring Boot</li>
+                <li>Python</li>
+                <li>Angular</li>
+                <li>Kafka</li>
+                <li>Kubernetes</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="role reveal">
+            <div class="role-meta">
+              <p class="role-period">Jun 2019 — Aug 2021</p>
+              <p class="role-place">Pune · On-site</p>
+            </div>
+            <div class="role-body">
+              <div class="role-head">
+                <span class="company-logo">
+                  <img src="/assets/logo-cognizant.svg" alt="" width="246" height="44" loading="lazy" />
+                </span>
+                <div>
+                  <h3>Cognizant</h3>
+                  <p class="role-title">Full Stack Developer</p>
+                </div>
+              </div>
+              <p class="role-summary">
+                Built features for Deutsche Telekom's B2B supplier-procurement
+                platform (D!VE) over 2+ years.
+              </p>
+              <ul class="role-points">
+                <li>Delivered end-to-end features across an Angular front end and Spring Boot back end for D!VE.</li>
+                <li>Built a reporting framework that generated complex business reports via MySQL stored procedures.</li>
+                <li>Managed 100+ CI/CD deployments from UAT to production with GitLab and OpenShift.</li>
+                <li>Improved page-load performance with gzip compression and front-end optimizations.</li>
+              </ul>
+              <ul class="tags">
+                <li>Java</li>
+                <li>Spring Boot</li>
+                <li>Angular</li>
+                <li>MySQL</li>
+                <li>OpenShift</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+
+        <div class="credentials">
+          <div class="credential-card reveal">
+            <h3 class="subhead">AWS certified — 7×</h3>
+            <ul class="cert-list">
+              <li>Generative AI Developer · Professional</li>
+              <li>Solutions Architect · Associate</li>
+              <li>Developer · Associate</li>
+              <li>CloudOps Engineer · Associate</li>
+              <li>Machine Learning Engineer · Associate</li>
+              <li>AI Practitioner</li>
+              <li>Cloud Practitioner</li>
+            </ul>
+          </div>
+          <div class="credential-card reveal" style="--d: 70ms">
+            <h3 class="subhead">Recognition</h3>
+            <ul class="recognition-list">
+              <li>Winner — Agno Global Agent Hackathon 2025 <span>(TripCraft AI)</span></li>
+              <li>Winner — Twilio × Dev.to Challenge 2024 <span>(Xpenser)</span></li>
+              <li>Facilitator — AWS Builders Bootcamp, Tokyo 2026</li>
+              <li>Runner-up — Redis × Dev.to &amp; daily.dev hackathons</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Stack -->
+      <section class="section container" id="stack" aria-labelledby="stack-title">
+        <header class="section-head reveal">
+          <p class="section-index">03 — Stack</p>
+          <h2 id="stack-title">Tools I build with</h2>
+          <p class="section-note">
+            The languages, frameworks and infrastructure I reach for to ship
+            reliable cloud and AI systems.
+          </p>
+        </header>
+
+        <div class="stack-grid">
+          <article class="stack-group reveal">
+            <h3>Languages &amp; Core</h3>
+            <ul class="tech-list">
+              <li class="tech-item"><img src="/assets/tech/java.svg" alt="" width="20" height="20" loading="lazy" decoding="async" />Java</li>
+              <li class="tech-item"><img src="/assets/tech/javascript.svg" alt="" width="20" height="20" loading="lazy" decoding="async" />JavaScript</li>
+              <li class="tech-item"><img src="/assets/tech/typescript.svg" alt="" width="20" height="20" loading="lazy" decoding="async" />TypeScript</li>
+              <li class="tech-item"><img src="/assets/tech/python.svg" alt="" width="20" height="20" loading="lazy" decoding="async" />Python</li>
+              <li class="tech-item"><img src="/assets/tech/nodejs.svg" alt="" width="20" height="20" loading="lazy" decoding="async" />Node.js</li>
+              <li class="tech-item"><img src="/assets/tech/html5.svg" alt="" width="20" height="20" loading="lazy" decoding="async" />HTML5</li>
+              <li class="tech-item"><img src="/assets/tech/css3.svg" alt="" width="20" height="20" loading="lazy" decoding="async" />CSS3</li>
+            </ul>
+          </article>
+
+          <article class="stack-group reveal" style="--d: 60ms">
+            <h3>Frameworks &amp; Libraries</h3>
+            <ul class="tech-list">
+              <li class="tech-item"><img src="/assets/tech/springboot.svg" alt="" width="20" height="20" loading="lazy" decoding="async" />Spring Boot</li>
+              <li class="tech-item"><img src="/assets/tech/express.svg" alt="" width="20" height="20" loading="lazy" decoding="async" />Express</li>
+              <li class="tech-item"><img src="/assets/tech/nextjs.svg" alt="" width="20" height="20" loading="lazy" decoding="async" />Next.js</li>
+              <li class="tech-item"><img src="/assets/tech/react.svg" alt="" width="20" height="20" loading="lazy" decoding="async" />React</li>
+              <li class="tech-item"><img src="/assets/tech/angular.svg" alt="" width="20" height="20" loading="lazy" decoding="async" />Angular</li>
+              <li class="tech-item"><img src="/assets/tech/fastapi.svg" alt="" width="20" height="20" loading="lazy" decoding="async" />FastAPI</li>
+              <li class="tech-item"><img src="/assets/tech/tailwindcss.svg" alt="" width="20" height="20" loading="lazy" decoding="async" />Tailwind CSS</li>
+              <li class="tech-item"><img src="/assets/tech/shadcn.svg" alt="" width="20" height="20" loading="lazy" decoding="async" />shadcn/ui</li>
+            </ul>
+          </article>
+
+          <article class="stack-group reveal">
+            <h3>AI &amp; Agentic</h3>
+            <ul class="tech-list">
+              <li class="tech-item"><img src="/assets/tech/chatgpt.svg" alt="" width="20" height="20" loading="lazy" decoding="async" />ChatGPT</li>
+              <li class="tech-item"><img src="/assets/tech/claude.svg" alt="" width="20" height="20" loading="lazy" decoding="async" />Claude</li>
+              <li class="tech-item"><img src="/assets/tech/gemini.svg" alt="" width="20" height="20" loading="lazy" decoding="async" />Google Gemini</li>
+              <li class="tech-item"><img src="/assets/tech/ollama.svg" alt="" width="20" height="20" loading="lazy" decoding="async" />Ollama</li>
+              <li class="tech-item"><img src="/assets/tech/langchain.svg" alt="" width="20" height="20" loading="lazy" decoding="async" />LangChain</li>
+              <li class="tech-item"><img src="/assets/tech/groq.svg" alt="" width="20" height="20" loading="lazy" decoding="async" />Groq</li>
+              <li class="tech-item"><img src="/assets/tech/mcp.svg" alt="" width="20" height="20" loading="lazy" decoding="async" />MCP</li>
+              <li class="tech-item"><img src="/assets/tech/huggingface.svg" alt="" width="20" height="20" loading="lazy" decoding="async" />Hugging Face</li>
+            </ul>
+          </article>
+
+          <article class="stack-group reveal" style="--d: 60ms">
+            <h3>Cloud &amp; DevOps</h3>
+            <ul class="tech-list">
+              <li class="tech-item"><img src="/assets/tech/aws.svg" alt="" width="20" height="20" loading="lazy" decoding="async" />AWS</li>
+              <li class="tech-item"><img src="/assets/tech/docker.svg" alt="" width="20" height="20" loading="lazy" decoding="async" />Docker</li>
+              <li class="tech-item"><img src="/assets/tech/kubernetes.svg" alt="" width="20" height="20" loading="lazy" decoding="async" />Kubernetes</li>
+              <li class="tech-item"><img src="/assets/tech/istio.svg" alt="" width="20" height="20" loading="lazy" decoding="async" />Istio</li>
+              <li class="tech-item"><img src="/assets/tech/opentelemetry.svg" alt="" width="20" height="20" loading="lazy" decoding="async" />OpenTelemetry</li>
+              <li class="tech-item"><img src="/assets/tech/nginx.svg" alt="" width="20" height="20" loading="lazy" decoding="async" />Nginx</li>
+              <li class="tech-item"><img src="/assets/tech/linux.svg" alt="" width="20" height="20" loading="lazy" decoding="async" />Linux</li>
+              <li class="tech-item"><img src="/assets/tech/gitlab.svg" alt="" width="20" height="20" loading="lazy" decoding="async" />GitLab</li>
+              <li class="tech-item"><img src="/assets/tech/grafana.svg" alt="" width="20" height="20" loading="lazy" decoding="async" />Grafana</li>
+              <li class="tech-item"><img src="/assets/tech/prometheus.svg" alt="" width="20" height="20" loading="lazy" decoding="async" />Prometheus</li>
+            </ul>
+          </article>
+
+          <article class="stack-group reveal">
+            <h3>Data &amp; Messaging</h3>
+            <ul class="tech-list">
+              <li class="tech-item"><img src="/assets/tech/postgresql.svg" alt="" width="20" height="20" loading="lazy" decoding="async" />PostgreSQL</li>
+              <li class="tech-item"><img src="/assets/tech/mysql.svg" alt="" width="20" height="20" loading="lazy" decoding="async" />MySQL</li>
+              <li class="tech-item"><img src="/assets/tech/mongodb.svg" alt="" width="20" height="20" loading="lazy" decoding="async" />MongoDB</li>
+              <li class="tech-item"><img src="/assets/tech/redis.svg" alt="" width="20" height="20" loading="lazy" decoding="async" />Redis</li>
+              <li class="tech-item"><img src="/assets/tech/rabbitmq.svg" alt="" width="20" height="20" loading="lazy" decoding="async" />RabbitMQ</li>
+              <li class="tech-item"><img src="/assets/tech/kafka.svg" alt="" width="20" height="20" loading="lazy" decoding="async" />Apache Kafka</li>
+              <li class="tech-item"><img src="/assets/tech/elasticsearch.svg" alt="" width="20" height="20" loading="lazy" decoding="async" />Elasticsearch</li>
+              <li class="tech-item"><img src="/assets/tech/oracle.svg" alt="" width="20" height="20" loading="lazy" decoding="async" />Oracle</li>
+            </ul>
+          </article>
+
+          <article class="stack-group reveal" style="--d: 60ms">
+            <h3>Tools &amp; Testing</h3>
+            <ul class="tech-list">
+              <li class="tech-item"><img src="/assets/tech/git.svg" alt="" width="20" height="20" loading="lazy" decoding="async" />Git</li>
+              <li class="tech-item"><img src="/assets/tech/github.svg" alt="" width="20" height="20" loading="lazy" decoding="async" />GitHub</li>
+              <li class="tech-item"><img src="/assets/tech/vscode.svg" alt="" width="20" height="20" loading="lazy" decoding="async" />VS Code</li>
+              <li class="tech-item"><img src="/assets/tech/intellij.svg" alt="" width="20" height="20" loading="lazy" decoding="async" />IntelliJ IDEA</li>
+              <li class="tech-item"><img src="/assets/tech/postman.svg" alt="" width="20" height="20" loading="lazy" decoding="async" />Postman</li>
+              <li class="tech-item"><img src="/assets/tech/maven.svg" alt="" width="20" height="20" loading="lazy" decoding="async" />Maven</li>
+              <li class="tech-item"><img src="/assets/tech/npm.svg" alt="" width="20" height="20" loading="lazy" decoding="async" />npm</li>
+              <li class="tech-item"><img src="/assets/tech/junit.svg" alt="" width="20" height="20" loading="lazy" decoding="async" />JUnit 5</li>
+              <li class="tech-item"><img src="/assets/tech/jest.svg" alt="" width="20" height="20" loading="lazy" decoding="async" />Jest</li>
+              <li class="tech-item"><img src="/assets/tech/playwright.svg" alt="" width="20" height="20" loading="lazy" decoding="async" />Playwright</li>
+              <li class="tech-item"><img src="/assets/tech/eslint.svg" alt="" width="20" height="20" loading="lazy" decoding="async" />ESLint</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- Writing -->
+      <section class="section container" id="writing" aria-labelledby="writing-title">
+        <header class="section-head reveal">
+          <p class="section-index">04 — Writing</p>
+          <h2 id="writing-title">Writing &amp; videos</h2>
+          <p class="section-note">
+            Blogs, tutorials and videos from across the platforms I write on.
+          </p>
+        </header>
+
+        <div class="writing-grid">
+          <a class="writing-card reveal" href="https://medium.com/@mtwn105" target="_blank" rel="noopener">
+            <span class="writing-platform">
+              <span class="platform-name"><span class="icon icon-medium" aria-hidden="true"></span>Medium</span>
+              <span class="writing-arrow" aria-hidden="true">↗</span>
+            </span>
+            <span class="writing-handle">@mtwn105</span>
+            <span class="writing-desc">Long-form articles and deep dives.</span>
+          </a>
+          <a class="writing-card reveal" style="--d: 50ms" href="https://dev.to/mtwn105" target="_blank" rel="noopener">
+            <span class="writing-platform">
+              <span class="platform-name"><span class="icon icon-devdotto" aria-hidden="true"></span>Dev.to</span>
+              <span class="writing-arrow" aria-hidden="true">↗</span>
+            </span>
+            <span class="writing-handle">@mtwn105</span>
+            <span class="writing-desc">Tutorials, experiments and community posts.</span>
+          </a>
+          <a class="writing-card reveal" style="--d: 100ms" href="https://blog.amitwani.dev" target="_blank" rel="noopener">
+            <span class="writing-platform">
+              <span class="platform-name"><span class="icon icon-pen" aria-hidden="true"></span>Blog</span>
+              <span class="writing-arrow" aria-hidden="true">↗</span>
+            </span>
+            <span class="writing-handle">blog.amitwani.dev</span>
+            <span class="writing-desc">Notes, guides and personal write-ups.</span>
+          </a>
+          <a class="writing-card reveal" style="--d: 150ms" href="https://www.youtube.com/@AmitWani" target="_blank" rel="noopener">
+            <span class="writing-platform">
+              <span class="platform-name"><span class="icon icon-youtube" aria-hidden="true"></span>YouTube</span>
+              <span class="writing-arrow" aria-hidden="true">↗</span>
+            </span>
+            <span class="writing-handle">@AmitWani</span>
+            <span class="writing-desc">Videos, demos and walkthroughs.</span>
+          </a>
+        </div>
+
+        <div class="latest-block reveal">
+          <div class="latest-head">
+            <h3 class="subhead">Latest writing &amp; videos</h3>
+            <p class="latest-note">Fresh from the feeds.</p>
+          </div>
+          <!-- LATEST:START -->
+      <div class="feed-grid">
+      <article class="feed-card">
+        <div class="feed-head">
+          <h3 class="feed-source"><span class="icon icon-medium" aria-hidden="true"></span>Medium</h3>
+          <a class="feed-more" href="https://medium.com/@mtwn105" target="_blank" rel="noopener">All posts <span aria-hidden="true">↗</span></a>
+        </div>
+        <ul class="feed-list">
+        <li>
+          <a class="feed-item" href="https://medium.com/@mtwn105/build-and-test-an-aws-order-workflow-locally-with-aws-emulator-ccbcc448163f" target="_blank" rel="noopener">
+            <span class="feed-title">Build and Test an AWS Order Workflow Locally with AWS Emulator</span>
+            <time datetime="2026-11-15">Nov 15, 2026</time>
+          </a>
+        </li>
+        <li>
+          <a class="feed-item" href="https://medium.com/@mtwn105/can-your-self-hosted-mongodb-handle-the-load-11c10dfb7a8a" target="_blank" rel="noopener">
+            <span class="feed-title">Can Your Self-Hosted MongoDB Handle the Load?</span>
+            <time datetime="2026-10-25">Oct 25, 2026</time>
+          </a>
+        </li>
+        <li>
+          <a class="feed-item" href="https://medium.com/@mtwn105/spring-retry-vs-resilience4j-vs-springs-built-in-retry-which-should-you-use-c0782f2e957b" target="_blank" rel="noopener">
+            <span class="feed-title">Spring Retry vs Resilience4j vs Spring’s Built-in Retry: Which Should You Use?</span>
+            <time datetime="2026-10-22">Oct 22, 2026</time>
+          </a>
+        </li>
+        </ul>
+      </article>
+      <article class="feed-card">
+        <div class="feed-head">
+          <h3 class="feed-source"><span class="icon icon-devdotto" aria-hidden="true"></span>Dev.to</h3>
+          <a class="feed-more" href="https://dev.to/mtwn105" target="_blank" rel="noopener">All posts <span aria-hidden="true">↗</span></a>
+        </div>
+        <ul class="feed-list">
+        <li>
+          <a class="feed-item" href="https://dev.to/mtwn105/contractbridge-let-local-gemma-repair-api-drift-without-trusting-it-blindly-4fk9" target="_blank" rel="noopener">
+            <span class="feed-title">ContractBridge: Let Local Gemma Repair API Drift Without Trusting It Blindly</span>
+            <time datetime="2026-10-25">Oct 25, 2026</time>
+          </a>
+        </li>
+        <li>
+          <a class="feed-item" href="https://dev.to/mtwn105/decipherit-building-a-notebooklm-inspired-ai-research-assistant-powered-by-bright-data-ckf" target="_blank" rel="noopener">
+            <span class="feed-title">DecipherIt: Building a NotebookLM-Inspired AI Research Assistant powered by Bright Data</span>
+            <time datetime="2025-05-25">May 25, 2025</time>
+          </a>
+        </li>
+        <li>
+          <a class="feed-item" href="https://dev.to/mtwn105/vibe-coded-ai-stock-analyst-with-amazon-q-in-1-hour-20hf" target="_blank" rel="noopener">
+            <span class="feed-title">Vibe Coded AI Stock Analyst with Amazon Q in 1 Hour!</span>
+            <time datetime="2025-05-12">May 12, 2025</time>
+          </a>
+        </li>
+        </ul>
+      </article>
+      <article class="feed-card">
+        <div class="feed-head">
+          <h3 class="feed-source"><span class="icon icon-pen" aria-hidden="true"></span>Blog</h3>
+          <a class="feed-more" href="https://blog.amitwani.dev" target="_blank" rel="noopener">All posts <span aria-hidden="true">↗</span></a>
+        </div>
+        <ul class="feed-list">
+        <li>
+          <a class="feed-item" href="https://blog.amitwani.dev/building-an-mcp-server-with-spring-boot-and-java" target="_blank" rel="noopener">
+            <span class="feed-title">Building an MCP Server with Spring Boot and Java</span>
+            <time datetime="2025-03-22">Mar 22, 2025</time>
+          </a>
+        </li>
+        <li>
+          <a class="feed-item" href="https://blog.amitwani.dev/how-to-self-host-umami-a-step-by-step-guide-to-privacy-focused-web-analytics-with-docker-setup" target="_blank" rel="noopener">
+            <span class="feed-title">How to Self-Host Umami: A Step-by-Step Guide to Privacy-Focused Web Analytics (With Docker Setup)</span>
+            <time datetime="2025-03-16">Mar 16, 2025</time>
+          </a>
+        </li>
+        <li>
+          <a class="feed-item" href="https://blog.amitwani.dev/explore-your-github-journey-with-github-wrapped" target="_blank" rel="noopener">
+            <span class="feed-title">Explore Your GitHub Journey with GitHub Wrapped</span>
+            <time datetime="2024-12-18">Dec 18, 2024</time>
+          </a>
+        </li>
+        </ul>
+      </article>
+      <article class="feed-card feed-card--video">
+        <div class="feed-head">
+          <h3 class="feed-source"><span class="icon icon-youtube" aria-hidden="true"></span>YouTube</h3>
+          <a class="feed-more" href="https://www.youtube.com/@AmitWani" target="_blank" rel="noopener">All videos <span aria-hidden="true">↗</span></a>
+        </div>
+        <ul class="feed-list feed-list--video">
+        <li>
+          <a class="feed-video" href="https://www.youtube.com/watch?v=nVuJo8_GQ3Q" target="_blank" rel="noopener">
+            <img class="feed-thumb" src="https://i.ytimg.com/vi/nVuJo8_GQ3Q/mqdefault.jpg" alt="" width="320" height="180" loading="lazy" />
+            <span class="feed-video-body">
+              <span class="feed-title">ContractBridge Demo - Fixing API Drift with Local Gemma</span>
+              <time datetime="2026-10-25">Oct 25, 2026</time>
+            </span>
+          </a>
+        </li>
+        <li>
+          <a class="feed-video" href="https://www.youtube.com/watch?v=eTll7EdQyY8" target="_blank" rel="noopener">
+            <img class="feed-thumb" src="https://i.ytimg.com/vi/eTll7EdQyY8/mqdefault.jpg" alt="" width="320" height="180" loading="lazy" />
+            <span class="feed-video-body">
+              <span class="feed-title">TripCraft AI - Your Journey, Perfectly Crafted with Intelligence</span>
+              <time datetime="2025-06-01">Jun 1, 2025</time>
+            </span>
+          </a>
+        </li>
+        <li>
+          <a class="feed-video" href="https://www.youtube.com/watch?v=CcfhiE4h9WY" target="_blank" rel="noopener">
+            <img class="feed-thumb" src="https://i.ytimg.com/vi/CcfhiE4h9WY/mqdefault.jpg" alt="" width="320" height="180" loading="lazy" />
+            <span class="feed-video-body">
+              <span class="feed-title">🎓 I Built the Research Assistant Every Student Wishes They Had 🤖 - Powered by Bright Data &amp; CrewAI ⚡</span>
+              <time datetime="2025-05-25">May 25, 2025</time>
+            </span>
+          </a>
+        </li>
+        </ul>
+      </article>
+      </div>
+      <!-- LATEST:END -->
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section class="contact container" id="contact" aria-labelledby="contact-title">
+        <div class="contact-box reveal">
+          <p class="section-index">05 — Contact</p>
+          <h2 id="contact-title">Let's build something <em>worth using.</em></h2>
+          <p class="contact-lead">
+            Open to conversations about engineering, agentic AI, and interesting
+            problems. The fastest way to reach me is email.
+          </p>
+          <div class="contact-actions">
+            <a class="contact-email" href="mailto:mtwn105@gmail.com">mtwn105@gmail.com</a>
+            <button class="copy-btn" type="button" data-copy="mtwn105@gmail.com">
+              Copy email
+            </button>
+          </div>
+          <ul class="contact-links" aria-label="Social links">
+            <li><a href="https://github.com/mtwn105" target="_blank" rel="noopener"><span class="icon icon-github" aria-hidden="true"></span>GitHub</a></li>
+            <li><a href="https://linkedin.com/in/mtwn105" target="_blank" rel="noopener"><span class="icon icon-linkedin" aria-hidden="true"></span>LinkedIn</a></li>
+            <li><a href="https://x.com/mtwn105" target="_blank" rel="noopener"><span class="icon icon-x" aria-hidden="true"></span>X</a></li>
+          </ul>
+          <span class="sr-only" id="copy-status" role="status" aria-live="polite"></span>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© <span id="year">2026</span> Amit Wani</p>
+        <p class="footer-note">Mumbai, India · Designed &amp; built with care</p>
+        <a class="footer-top" href="#top">Back to top <span aria-hidden="true">↑</span></a>
+      </div>
+    </footer>
+
+    <script src="/script.js?v=2" defer></script>
+  </body>
+</html>
